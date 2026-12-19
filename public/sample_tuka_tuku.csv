@@ -1,0 +1,3 @@
+kode_pesanan_sumber,nama_pelanggan,tanggal_pemesanan,tanggal_pengambilan,status_pesanan,kode_produk_tuka_tuku,jumlah
+TT-UJI-001,Pelanggan simulasi,2027-01-19 09:00:00,2027-01-20,MENUNGGU,TT-NA01,2
+TT-UJI-001,Pelanggan simulasi,2027-01-19 09:00:00,2027-01-20,MENUNGGU,TT-NG01,3
