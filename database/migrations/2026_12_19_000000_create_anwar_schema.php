@@ -19,7 +19,7 @@ return new class extends Migration {
         if ($existing) {
             throw new \RuntimeException('Skema bisnis ANWAR hanya terpasang sebagian; periksa database dan backup sebelum melanjutkan.');
         }
-        if (DB::getDriverName() !== 'mysql') {
+        if (!in_array(DB::getDriverName(), ['mysql', 'mariadb'], true)) {
             throw new \RuntimeException('Skema ANWAR memerlukan koneksi MySQL/MariaDB. Atur DB_CONNECTION=mysql.');
         }
 
